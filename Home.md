@@ -12,9 +12,9 @@ This is the Wiki for the Movecraft plugin. As the name suggests, you build a cra
 - **[TylerS1066](http://github.com/tylers1066)** Tester - Airship Pirates Owner
 - **[FrozenBeard](https://github.com/FrozenBeard)** Tester/Documenter - [PirateCraft Owner](http://www.piratemc.com)
 - **[C_Corp2002](https://github.com/ccorp2002)** Documenter - [ColossalCombat Owner](https://www.planetminecraft.com/server/colossal-combat-4-0-1-9-x-1-13-x/)
-- **XGN_XLency** Tester - [Galactic Craft owner](mc-galactic-craft.enjin.com)
+- **XGN_XLency** Tester - [Galactic Craft owner](https://mc-galactic-craft.enjin.com)
 - **[Zaify](https://github.com/galacticwarrior9)** Tester - [CometCraft Network owner](https://cometcraft-reloaded.enjin.com/)
-- **SavDoesStuff** Tester - [Downtime Network owner](dtnetwork.tk)
+- **SavDoesStuff** Tester - [Downtime Network owner](https://dtnetwork.tk)
 - **VariousArtist** Previous Tester/Ticket Manager/Documenter
 - **TBMC** General Contributions
 - **[mwkaicz](https://github.com/mwkaicz)** Previous Ticket Manager
